@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react';
 
 const categoryColors = {
   makeup: { gradient: 'from-rose-50 to-white', accent: 'rose-500', text: 'rose-950' },
-  skincare: { gradient: 'from-stone-100 to-white', accent: 'stone-500', text: 'stone-900' },
+  skincare: { gradient: 'from-orange-50 via-amber-50 to-white', accent: 'orange-400', text: 'orange-900' },
   gifts_women: { gradient: 'from-pink-50 to-white', accent: 'pink-400', text: 'pink-950' },
   gifts_men: { gradient: 'from-emerald-50 to-white', accent: 'emerald-600', text: 'emerald-950' },
   books: { gradient: 'from-amber-50 to-white', accent: 'amber-700', text: 'amber-950' }
