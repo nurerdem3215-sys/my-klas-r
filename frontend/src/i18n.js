@@ -169,8 +169,8 @@ const resources = {
       categories: {
         makeup: 'Make-up-Produkte',
         skincare: 'Hautpflege',
-        giftsWomen: 'Geschenke für Frauen',
-        giftsMen: 'Geschenke für Männer',
+        gifts_women: 'Geschenke für Frauen',
+        gifts_men: 'Geschenke für Männer',
         books: 'Buchempfehlungen'
       },
       post: {
