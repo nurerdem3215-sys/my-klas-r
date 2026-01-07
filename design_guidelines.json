@@ -1,0 +1,189 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Lumina Blog",
+      "vibe": "Editorial, Trustworthy, Aesthetic, Organized",
+      "archetype": "The Modern Curator",
+      "principles": [
+        "Content is King: Typography and imagery take center stage.",
+        "Breathing Room: Generous whitespace to create a luxury feel.",
+        "Category Coding: Distinct color palettes for each section to guide the user.",
+        "Trust Signals: Reviews and ratings are prominent and beautifully designed."
+      ]
+    },
+    "typography": {
+      "fonts": {
+        "heading": {
+          "family": "Playfair Display",
+          "weights": ["400", "600", "700"],
+          "usage": "Main headlines, section titles, featured quotes"
+        },
+        "body": {
+          "family": "Manrope",
+          "weights": ["400", "500", "600"],
+          "usage": "Article text, UI elements, navigation"
+        },
+        "accent": {
+          "family": "JetBrains Mono",
+          "weights": ["400"],
+          "usage": "Tags, 'read time', metadata, price"
+        }
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-serif tracking-tight leading-tight",
+        "h2": "text-3xl md:text-5xl font-serif tracking-tight",
+        "h3": "text-2xl md:text-3xl font-serif",
+        "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+        "body_base": "text-base leading-relaxed text-foreground/80",
+        "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+      }
+    },
+    "colors": {
+      "palette": {
+        "base": {
+          "background": "#faf9f6",
+          "foreground": "#1a1a1a",
+          "card": "#ffffff",
+          "border": "#e5e5e5"
+        },
+        "categories": {
+          "makeup": {
+            "primary": "rose-500",
+            "background": "rose-50",
+            "text": "rose-950",
+            "border": "rose-200"
+          },
+          "gifts_women": {
+            "primary": "pink-400",
+            "background": "pink-50",
+            "text": "pink-950",
+            "border": "pink-200"
+          },
+          "gifts_men": {
+            "primary": "emerald-600",
+            "background": "emerald-50",
+            "text": "emerald-950",
+            "border": "emerald-200"
+          },
+          "skincare": {
+            "primary": "stone-500",
+            "background": "stone-100",
+            "text": "stone-900",
+            "border": "stone-200"
+          },
+          "books": {
+            "primary": "amber-700",
+            "background": "amber-50",
+            "text": "amber-950",
+            "border": "amber-200"
+          }
+        }
+      },
+      "gradients": {
+        "makeup": "bg-gradient-to-br from-rose-50 to-white",
+        "skincare": "bg-gradient-to-br from-stone-100 to-white",
+        "gifts": "bg-gradient-to-br from-pink-50 via-white to-emerald-50"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "rounded-full px-8 py-3 bg-primary text-primary-foreground hover:opacity-90 transition-all duration-300 font-medium tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-0.5",
+        "secondary": "rounded-full px-8 py-3 bg-white border border-input hover:bg-accent hover:text-accent-foreground transition-all duration-300 font-medium",
+        "ghost": "rounded-full px-4 py-2 hover:bg-accent hover:text-accent-foreground transition-colors font-medium"
+      },
+      "cards": {
+        "blog": "group relative overflow-hidden rounded-2xl bg-white border border-border/50 hover:shadow-xl transition-all duration-500 hover:-translate-y-1",
+        "product": "relative bg-white rounded-xl p-4 border border-border/40 hover:border-primary/20 transition-colors",
+        "review": "bg-card p-6 rounded-2xl border border-border/50 shadow-sm"
+      },
+      "inputs": {
+        "default": "h-12 rounded-lg border-input bg-background px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    },
+    "layout": {
+      "container": "container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl",
+      "section_spacing": "py-16 md:py-24 lg:py-32",
+      "grid_bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8"
+    },
+    "motion": {
+      "hover": "transition-all duration-300 ease-out",
+      "fade_in": "animate-in fade-in duration-700 slide-in-from-bottom-4",
+      "stagger": "stagger-100"
+    }
+  },
+  "assets": {
+    "images": {
+      "makeup": [
+        {
+          "url": "https://images.unsplash.com/photo-1615793685200-5802ff8bbea7",
+          "alt": "Minimalist makeup flatlay",
+          "usage": "Hero section or Makeup category card"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1544838673-1a1acb7e049d",
+          "alt": "Cosmetics set",
+          "usage": "Product review detail page"
+        }
+      ],
+      "skincare": [
+        {
+          "url": "https://images.unsplash.com/photo-1765963449601-02d96e3dcfcb",
+          "alt": "Skincare gift set neutral",
+          "usage": "Skincare category hero"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1739961530627-4ca0bb400ace",
+          "alt": "Lotion tube on bathtub",
+          "usage": "Skincare product detail"
+        }
+      ],
+      "gifts_women": [
+        {
+          "url": "https://images.unsplash.com/photo-1700045530510-6e03007a8f48",
+          "alt": "Pink gift box",
+          "usage": "Gifts for Women category"
+        }
+      ],
+      "gifts_men": [
+        {
+          "url": "https://images.unsplash.com/photo-1734973451229-05c311a7f2db",
+          "alt": "Green wrapped presents",
+          "usage": "Gifts for Men category"
+        }
+      ],
+      "books": [
+        {
+          "url": "https://images.unsplash.com/photo-1632861116304-b27d2121a59b",
+          "alt": "Open book with coffee",
+          "usage": "Books category hero"
+        }
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "usage": "Use thin strokes (stroke-width={1.5}) for elegance"
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Use the 'Playfair Display' font for all headings to maintain the editorial vibe.",
+      "Implement the specific color palettes for each category page (Makeup, Skincare, Gifts).",
+      "Ensure generous whitespace (padding-y-24 or more) between sections.",
+      "Use 'glassmorphism' for the sticky navigation bar.",
+      "Do NOT use generic shadows; use subtle borders and large blur radii.",
+      "All interactive elements must have a 'data-testid' attribute."
+    ],
+    "pages": {
+      "home": "Create a 'Bento Grid' layout showcasing the 4 main categories (Makeup, Skincare, Gifts, Books). Use the provided images as backgrounds for these grid items.",
+      "blog_detail": "Focus on readability. Center the content column (max-w-3xl) but keep the hero image full-width.",
+      "product_review": "Include a 'Pros & Cons' section with distinct styling (green checkmarks, red crosses). Add a 'Rating' component.",
+      "admin": "Keep the admin panel clean and functional, using the 'Skincare' (Neutral) palette to avoid visual fatigue."
+    }
+  },
+  "universal_guidelines": [
+    "Avoid 'AI slop' aesthetics (generic gradients, centered text everywhere).",
+    "Use 'sonner' for toast notifications.",
+    "Prioritize 'Shadcn UI' components but customize them to match the 'Editorial' theme (e.g., rounded-none or rounded-full, serif fonts in dialogs).",
+    "Ensure mobile responsiveness for all grids (grid-cols-1 on mobile)."
+  ]
+}
