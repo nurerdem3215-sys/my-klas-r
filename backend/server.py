@@ -80,6 +80,7 @@ class BlogPostCreate(BaseModel):
     cons: Optional[dict] = None
     rating: Optional[float] = None
     tags: List[str] = []
+    affiliate_links: Optional[dict] = None
 
 class Review(BaseModel):
     model_config = ConfigDict(extra="ignore")
