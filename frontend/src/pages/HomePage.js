@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react';
 
 const categoryColors = {
   makeup: { bg: 'bg-gradient-to-br from-rose-50 to-white', text: 'text-rose-950', hover: 'hover:shadow-rose-200' },
-  skincare: { bg: 'bg-gradient-to-br from-stone-100 to-white', text: 'text-stone-900', hover: 'hover:shadow-stone-200' },
+  skincare: { bg: 'bg-gradient-to-br from-orange-50 via-amber-50 to-white', text: 'text-orange-900', hover: 'hover:shadow-orange-200' },
   gifts_women: { bg: 'bg-gradient-to-br from-pink-50 to-white', text: 'text-pink-950', hover: 'hover:shadow-pink-200' },
   gifts_men: { bg: 'bg-gradient-to-br from-emerald-50 to-white', text: 'text-emerald-950', hover: 'hover:shadow-emerald-200' },
   books: { bg: 'bg-gradient-to-br from-amber-50 to-white', text: 'text-amber-950', hover: 'hover:shadow-amber-200' }
