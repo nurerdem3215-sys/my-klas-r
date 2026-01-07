@@ -41,7 +41,10 @@ const resources = {
         submit: 'Gönder',
         addToFavorites: 'Favorilere Ekle',
         removeFromFavorites: 'Favorilerden Çıkar',
-        readMore: 'Devamını Oku'
+        readMore: 'Devamını Oku',
+        buyNow: 'Satın Al',
+        availableAt: 'Satın Alabileceğiniz Platformlar',
+        disclaimer: '* Bu affiliate linkler üzerinden yapılan alışverişlerden küçük bir komisyon alabiliriz. Bu sizin için ekstra maliyet oluşturmaz.'
       },
       auth: {
         login: 'Giriş Yap',
