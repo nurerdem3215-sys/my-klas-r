@@ -44,7 +44,7 @@ function RegisterPage() {
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl border border-border/50 p-8 shadow-sm">
             <h1 className="text-3xl font-serif tracking-tight mb-2" data-testid="register-title">{t('auth.register')}</h1>
-            <p className="text-muted-foreground mb-8">Join Lumina today</p>
+            <p className="text-muted-foreground mb-8">Join Pick & Care today</p>
 
             <form onSubmit={handleRegister} className="space-y-4">
               <div>
