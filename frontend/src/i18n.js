@@ -239,7 +239,8 @@ const resources = {
       home: {
         hero: 'دليلك للجمال ونمط الحياة',
         subtitle: 'منتجات المكياج الشائعة، العناية بالبشرة، أفكار الهدايا ومراجعات الكتب',
-        exploreCategories: 'استكشف الفئات'
+        exploreCategories: 'استكشف الفئات',
+        latestPosts: 'أحدث المنشورات'
       },
       categories: {
         makeup: 'منتجات المكياج',
