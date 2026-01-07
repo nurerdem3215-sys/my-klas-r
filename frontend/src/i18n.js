@@ -117,7 +117,10 @@ const resources = {
         submit: 'Submit',
         addToFavorites: 'Add to Favorites',
         removeFromFavorites: 'Remove from Favorites',
-        readMore: 'Read More'
+        readMore: 'Read More',
+        buyNow: 'Buy Now',
+        availableAt: 'Available At',
+        disclaimer: '* We may earn a small commission from purchases made through these affiliate links at no extra cost to you.'
       },
       auth: {
         login: 'Login',
