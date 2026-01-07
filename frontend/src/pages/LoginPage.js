@@ -43,7 +43,7 @@ function LoginPage() {
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl border border-border/50 p-8 shadow-sm">
             <h1 className="text-3xl font-serif tracking-tight mb-2" data-testid="login-title">{t('auth.login')}</h1>
-            <p className="text-muted-foreground mb-8">Welcome back to Lumina</p>
+            <p className="text-muted-foreground mb-8">Welcome back to Pick & Care</p>
 
             <form onSubmit={handleLogin} className="space-y-4">
               <div>
