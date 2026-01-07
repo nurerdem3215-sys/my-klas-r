@@ -50,22 +50,38 @@ function Navigation() {
       <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="font-serif text-2xl font-bold tracking-tight" data-testid="nav-logo">
-            Lumina
+            Pick & Care
           </Link>
 
           <div className="hidden md:flex items-center gap-6">
+            <Link to="/" className="text-sm font-medium hover:text-foreground/80 transition-colors" data-testid="nav-home">
+              {t('nav.home')}
+            </Link>
             <Link to="/category/makeup" className="text-sm font-medium hover:text-rose-500 transition-colors" data-testid="nav-makeup">
               {t('nav.makeup')}
             </Link>
             <Link to="/category/skincare" className="text-sm font-medium hover:text-orange-400 transition-colors" data-testid="nav-skincare">
               {t('nav.skincare')}
             </Link>
-            <Link to="/category/gifts_women" className="text-sm font-medium hover:text-pink-400 transition-colors" data-testid="nav-gifts-women">
-              {t('nav.giftsWomen')}
-            </Link>
-            <Link to="/category/gifts_men" className="text-sm font-medium hover:text-emerald-600 transition-colors" data-testid="nav-gifts-men">
-              {t('nav.giftsMen')}
-            </Link>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button className="text-sm font-medium hover:text-foreground/80 transition-colors" data-testid="nav-gift-ideas">
+                  Gift Ideas
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="center">
+                <DropdownMenuItem asChild>
+                  <Link to="/category/gifts_women" className="cursor-pointer" data-testid="nav-gifts-women">
+                    {t('nav.giftsWomen')}
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/gifts_men" className="cursor-pointer" data-testid="nav-gifts-men">
+                    {t('nav.giftsMen')}
+                  </Link>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
             <Link to="/category/books" className="text-sm font-medium hover:text-amber-700 transition-colors" data-testid="nav-books">
               {t('nav.books')}
             </Link>
