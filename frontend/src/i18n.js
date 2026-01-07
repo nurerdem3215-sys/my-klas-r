@@ -241,8 +241,8 @@ const resources = {
       categories: {
         makeup: 'منتجات المكياج',
         skincare: 'العناية بالبشرة',
-        giftsWomen: 'هدايا للنساء',
-        giftsMen: 'هدايا للرجال',
+        gifts_women: 'هدايا للنساء',
+        gifts_men: 'هدايا للرجال',
         books: 'توصيات الكتب'
       },
       post: {
