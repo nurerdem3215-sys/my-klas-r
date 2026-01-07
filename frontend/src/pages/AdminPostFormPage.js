@@ -34,7 +34,12 @@ function AdminPostFormPage() {
     pros_en: '',
     cons_en: '',
     rating: '',
-    tags: ''
+    tags: '',
+    affiliate_amazon: '',
+    affiliate_sephora: '',
+    affiliate_ulta: '',
+    affiliate_trendyol: '',
+    affiliate_hepsiburada: ''
   });
 
   useEffect(() => {
