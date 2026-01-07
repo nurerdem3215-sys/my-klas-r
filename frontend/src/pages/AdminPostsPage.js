@@ -61,7 +61,7 @@ function AdminPostsPage() {
 
           {loading ? (
             <div className="text-center py-20">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-stone-500 mx-auto"></div>
+              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-orange-400 mx-auto"></div>
             </div>
           ) : (
             <div className="space-y-4" data-testid="posts-list">
