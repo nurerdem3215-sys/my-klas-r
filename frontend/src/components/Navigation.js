@@ -57,7 +57,7 @@ function Navigation() {
             <Link to="/category/makeup" className="text-sm font-medium hover:text-rose-500 transition-colors" data-testid="nav-makeup">
               {t('nav.makeup')}
             </Link>
-            <Link to="/category/skincare" className="text-sm font-medium hover:text-stone-500 transition-colors" data-testid="nav-skincare">
+            <Link to="/category/skincare" className="text-sm font-medium hover:text-orange-400 transition-colors" data-testid="nav-skincare">
               {t('nav.skincare')}
             </Link>
             <Link to="/category/gifts_women" className="text-sm font-medium hover:text-pink-400 transition-colors" data-testid="nav-gifts-women">
