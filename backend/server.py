@@ -45,6 +45,13 @@ class LoginRequest(BaseModel):
     email: EmailStr
     password: str
 
+class AffiliateLinks(BaseModel):
+    amazon: Optional[str] = None
+    sephora: Optional[str] = None
+    ulta: Optional[str] = None
+    trendyol: Optional[str] = None
+    hepsiburada: Optional[str] = None
+
 class BlogPost(BaseModel):
     model_config = ConfigDict(extra="ignore")
     post_id: str
@@ -59,6 +66,7 @@ class BlogPost(BaseModel):
     cons: Optional[dict] = None
     rating: Optional[float] = None
     tags: List[str] = []
+    affiliate_links: Optional[AffiliateLinks] = None
     created_at: str
     updated_at: str
 
