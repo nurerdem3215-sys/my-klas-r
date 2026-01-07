@@ -298,7 +298,7 @@ const resources = {
 
 const browserLang = navigator.language.split('-')[0];
 const supportedLangs = ['tr', 'en', 'de', 'ar'];
-const defaultLang = supportedLangs.includes(browserLang) ? browserLang : 'en';
+const defaultLang = 'tr'; // Varsayılan dil Türkçe
 const savedLang = localStorage.getItem('language') || defaultLang;
 
 i18n
