@@ -25,8 +25,8 @@ const resources = {
       categories: {
         makeup: 'Makyaj Ürünleri',
         skincare: 'Cilt Bakımı',
-        giftsWomen: 'Kadınlar İçin Hediyeler',
-        giftsMen: 'Erkekler İçin Hediyeler',
+        gifts_women: 'Kadınlar İçin Hediyeler',
+        gifts_men: 'Erkekler İçin Hediyeler',
         books: 'Kitap Önerileri'
       },
       post: {
