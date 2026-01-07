@@ -166,7 +166,8 @@ const resources = {
       home: {
         hero: 'Ihr Beauty- und Lifestyle-Guide',
         subtitle: 'Beliebte Make-up-Produkte, Hautpflege, Geschenkideen und Buchbesprechungen',
-        exploreCategories: 'Kategorien Erkunden'
+        exploreCategories: 'Kategorien Erkunden',
+        latestPosts: 'Neueste Beiträge'
       },
       categories: {
         makeup: 'Make-up-Produkte',
