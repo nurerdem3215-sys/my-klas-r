@@ -117,13 +117,13 @@ function HomePage() {
                   <div className="aspect-video overflow-hidden">
                     <img
                       src={post.image_url}
-                      alt={post.title.en}
+                      alt={post.title[i18n.language] || post.title.en}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                   <div className="p-6">
-                    <h3 className="text-xl font-serif mb-2 line-clamp-2">{post.title.en}</h3>
-                    <p className="text-sm text-muted-foreground line-clamp-2">{post.excerpt.en}</p>
+                    <h3 className="text-xl font-serif mb-2 line-clamp-2">{post.title[i18n.language] || post.title.en}</h3>
+                    <p className="text-sm text-muted-foreground line-clamp-2">{post.excerpt[i18n.language] || post.excerpt.en}</p>
                   </div>
                 </Link>
               ))}
