@@ -97,8 +97,8 @@ const resources = {
       categories: {
         makeup: 'Makeup Products',
         skincare: 'Skincare',
-        giftsWomen: 'Gifts for Women',
-        giftsMen: 'Gifts for Men',
+        gifts_women: 'Gifts for Women',
+        gifts_men: 'Gifts for Men',
         books: 'Book Recommendations'
       },
       post: {
