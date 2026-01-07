@@ -70,7 +70,12 @@ function AdminPostFormPage() {
         pros_en: post.pros?.en || '',
         cons_en: post.cons?.en || '',
         rating: post.rating || '',
-        tags: post.tags.join(', ')
+        tags: post.tags.join(', '),
+        affiliate_amazon: post.affiliate_links?.amazon || '',
+        affiliate_sephora: post.affiliate_links?.sephora || '',
+        affiliate_ulta: post.affiliate_links?.ulta || '',
+        affiliate_trendyol: post.affiliate_links?.trendyol || '',
+        affiliate_hepsiburada: post.affiliate_links?.hepsiburada || ''
       });
     } catch (error) {
       console.error('Error fetching post:', error);
