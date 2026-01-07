@@ -20,7 +20,8 @@ const resources = {
       home: {
         hero: 'Güzellik ve Yaşam Rehberiniz',
         subtitle: 'Popüler makyaj ürünleri, cilt bakımı, hediye önerileri ve kitap incelemeleri',
-        exploreCategories: 'Kategorileri Keşfet'
+        exploreCategories: 'Kategorileri Keşfet',
+        latestPosts: 'Son Yazılar'
       },
       categories: {
         makeup: 'Makyaj Ürünleri',
