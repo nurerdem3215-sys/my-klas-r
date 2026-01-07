@@ -111,7 +111,14 @@ function AdminPostFormPage() {
       pros: formData.pros_en ? { en: formData.pros_en } : null,
       cons: formData.cons_en ? { en: formData.cons_en } : null,
       rating: formData.rating ? parseFloat(formData.rating) : null,
-      tags: formData.tags.split(',').map(t => t.trim()).filter(t => t)
+      tags: formData.tags.split(',').map(t => t.trim()).filter(t => t),
+      affiliate_links: {
+        amazon: formData.affiliate_amazon || null,
+        sephora: formData.affiliate_sephora || null,
+        ulta: formData.affiliate_ulta || null,
+        trendyol: formData.affiliate_trendyol || null,
+        hepsiburada: formData.affiliate_hepsiburada || null
+      }
     };
 
     try {
