@@ -197,6 +197,74 @@ function PostDetailPage() {
             })}
           </div>
 
+          {/* Affiliate Links Section */}
+          {post.affiliate_links && Object.values(post.affiliate_links).some(link => link) && (
+            <div className="bg-gradient-to-r from-amber-50 to-orange-50 rounded-2xl p-8 border border-amber-200 mb-12">
+              <h3 className="text-2xl font-serif mb-4 text-amber-900">{t('post.availableAt')}</h3>
+              <div className="flex flex-wrap gap-3 mb-4">
+                {post.affiliate_links.amazon && (
+                  <a
+                    href={post.affiliate_links.amazon}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#FF9900] text-white rounded-full font-medium hover:bg-[#FF9900]/90 transition-colors"
+                    data-testid="affiliate-amazon"
+                  >
+                    <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.525.13.12.174.09.336-.12.48-.256.19-.6.41-1.006.654-1.244.743-2.64 1.316-4.185 1.726-1.53.406-3.045.61-4.516.61-2.265 0-4.463-.398-6.595-1.193-2.128-.794-4.008-1.908-5.633-3.344-.13-.116-.15-.23-.06-.36zm23.71-1.584c-.13-.28-.428-.388-.874-.322-.508.074-.852.26-.874.554-.02.292.21.448.687.448.46 0 1.008-.226 1.062-.68zm-1.464-5.967c-.26-.548-.604-.82-1.03-.82-.348 0-.548.168-.604.507-.02.12-.02.31 0 .574.13.86.452 1.55.963 2.07.148.15.295.224.442.224.348 0 .582-.304.7-.91.02-.122.02-.304 0-.548-.036-.425-.212-.8-.47-1.097z"/>
+                    </svg>
+                    Amazon
+                  </a>
+                )}
+                {post.affiliate_links.sephora && (
+                  <a
+                    href={post.affiliate_links.sephora}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-black text-white rounded-full font-medium hover:bg-black/90 transition-colors"
+                    data-testid="affiliate-sephora"
+                  >
+                    Sephora
+                  </a>
+                )}
+                {post.affiliate_links.ulta && (
+                  <a
+                    href={post.affiliate_links.ulta}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#E4126B] text-white rounded-full font-medium hover:bg-[#E4126B]/90 transition-colors"
+                    data-testid="affiliate-ulta"
+                  >
+                    Ulta Beauty
+                  </a>
+                )}
+                {post.affiliate_links.trendyol && (
+                  <a
+                    href={post.affiliate_links.trendyol}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#F27A1A] text-white rounded-full font-medium hover:bg-[#F27A1A]/90 transition-colors"
+                    data-testid="affiliate-trendyol"
+                  >
+                    Trendyol
+                  </a>
+                )}
+                {post.affiliate_links.hepsiburada && (
+                  <a
+                    href={post.affiliate_links.hepsiburada}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#FF6000] text-white rounded-full font-medium hover:bg-[#FF6000]/90 transition-colors"
+                    data-testid="affiliate-hepsiburada"
+                  >
+                    Hepsiburada
+                  </a>
+                )}
+              </div>
+              <p className="text-xs text-amber-800 italic">{t('post.disclaimer')}</p>
+            </div>
+          )}
+
           {(pros || cons) && (
             <div className="grid md:grid-cols-2 gap-6 mb-12">
               {pros && (
