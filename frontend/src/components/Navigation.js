@@ -66,7 +66,7 @@ function Navigation() {
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <button className="text-sm font-medium hover:text-foreground/80 transition-colors" data-testid="nav-gift-ideas">
-                  Gift Ideas
+                  {t('nav.giftIdeas')}
                 </button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="center">
