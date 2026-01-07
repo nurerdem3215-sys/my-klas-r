@@ -272,6 +272,66 @@ function AdminPostFormPage() {
               />
             </div>
 
+            {/* Affiliate Links Section */}
+            <div className="border-t pt-8 mt-8">
+              <h3 className="text-xl font-serif mb-4">Affiliate Links (Opsiyonel)</h3>
+              <p className="text-sm text-muted-foreground mb-6">
+                Ürün satın alma linkleri ekleyin. Boş bırakılan alanlar gösterilmeyecektir.
+              </p>
+              <div className="space-y-4">
+                <div>
+                  <Label>Amazon Associates Link</Label>
+                  <Input
+                    value={formData.affiliate_amazon}
+                    onChange={(e) => handleChange('affiliate_amazon', e.target.value)}
+                    placeholder="https://amazon.com/..."
+                    className="mt-1"
+                    data-testid="affiliate-amazon-input"
+                  />
+                </div>
+                <div>
+                  <Label>Sephora Affiliate Link</Label>
+                  <Input
+                    value={formData.affiliate_sephora}
+                    onChange={(e) => handleChange('affiliate_sephora', e.target.value)}
+                    placeholder="https://sephora.com/..."
+                    className="mt-1"
+                    data-testid="affiliate-sephora-input"
+                  />
+                </div>
+                <div>
+                  <Label>Ulta Beauty Link</Label>
+                  <Input
+                    value={formData.affiliate_ulta}
+                    onChange={(e) => handleChange('affiliate_ulta', e.target.value)}
+                    placeholder="https://ulta.com/..."
+                    className="mt-1"
+                    data-testid="affiliate-ulta-input"
+                  />
+                </div>
+                <div>
+                  <Label>Trendyol Partner Link</Label>
+                  <Input
+                    value={formData.affiliate_trendyol}
+                    onChange={(e) => handleChange('affiliate_trendyol', e.target.value)}
+                    placeholder="https://trendyol.com/..."
+                    className="mt-1"
+                    data-testid="affiliate-trendyol-input"
+                  />
+                </div>
+                <div>
+                  <Label>Hepsiburada Affiliate Link</Label>
+                  <Input
+                    value={formData.affiliate_hepsiburada}
+                    onChange={(e) => handleChange('affiliate_hepsiburada', e.target.value)}
+                    placeholder="https://hepsiburada.com/..."
+                    className="mt-1"
+                    data-testid="affiliate-hepsiburada-input"
+                  />
+                </div>
+              </div>
+            </div>
+
             <div className="flex gap-4">
               <Button type="submit" disabled={loading} className="rounded-full" data-testid="save-btn">
                 {loading ? 'Saving...' : t('admin.save')}
