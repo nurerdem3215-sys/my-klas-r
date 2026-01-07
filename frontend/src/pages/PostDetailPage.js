@@ -168,7 +168,33 @@ function PostDetailPage() {
           </div>
 
           <div className="prose prose-lg max-w-none mb-12" data-testid="post-content">
-            <p className="text-lg leading-relaxed text-foreground/80">{content}</p>
+            {content.split('---').map((section, idx) => {
+              // Her section'ı paragraf olarak render et
+              return (
+                <div key={idx} className={idx > 0 ? 'mt-8 pt-8 border-t border-border/30' : ''}>
+                  {section.split('\n\n').map((paragraph, pIdx) => {
+                    // Bold başlıkları (** ile başlayanlar) özel işle
+                    if (paragraph.trim().startsWith('**')) {
+                      const parts = paragraph.match(/\*\*(.+?)\*\*(.*)/s);
+                      if (parts) {
+                        return (
+                          <div key={pIdx} className="mb-6">
+                            <h3 className="text-xl font-bold text-foreground mb-3">{parts[1]}</h3>
+                            {parts[2] && <p className="text-lg leading-relaxed text-foreground/80">{parts[2].trim()}</p>}
+                          </div>
+                        );
+                      }
+                    }
+                    // Normal paragraflar
+                    return paragraph.trim() ? (
+                      <p key={pIdx} className="text-lg leading-relaxed text-foreground/80 mb-4">
+                        {paragraph}
+                      </p>
+                    ) : null;
+                  })}
+                </div>
+              );
+            })}
           </div>
 
           {(pros || cons) && (
