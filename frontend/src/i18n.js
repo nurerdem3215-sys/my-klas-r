@@ -93,7 +93,8 @@ const resources = {
       home: {
         hero: 'Your Beauty & Lifestyle Guide',
         subtitle: 'Popular makeup products, skincare, gift ideas and book reviews',
-        exploreCategories: 'Explore Categories'
+        exploreCategories: 'Explore Categories',
+        latestPosts: 'Latest Posts'
       },
       categories: {
         makeup: 'Makeup Products',
