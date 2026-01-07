@@ -5,12 +5,13 @@ const resources = {
   tr: {
     translation: {
       nav: {
-        home: 'Ana Sayfa',
+        home: 'Anasayfa',
         makeup: 'Makyaj',
         skincare: 'Cilt Bakımı',
-        giftsWomen: 'Kadın Hediyeleri',
-        giftsMen: 'Erkek Hediyeleri',
-        books: 'Kitaplar',
+        giftIdeas: 'Hediye Fikirleri',
+        giftsWomen: 'Kadın',
+        giftsMen: 'Erkek',
+        books: 'Kitap Önerileri',
         profile: 'Profil',
         admin: 'Admin',
         login: 'Giriş',
